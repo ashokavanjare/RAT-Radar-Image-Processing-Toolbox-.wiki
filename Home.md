@@ -1,0 +1,3 @@
+Welcome to the RAT-Radar-Image-Processing-Toolbox- wiki!
+
+RAT (Radar Tools) is a powerful open-source software tool for processing SAR (Synthetic Aperture Radar) remote sensing data. Our motivation to start the development of RAT is that modern remote sensing software like Erdas Image or ENVI include only some basic SAR functionality. Advanced algorithms in SAR polarimetry (PolSAR), interferometry (InSAR) and polarimetric interferometry (PolInSAR) have to be implemented by oneself. So we descided to start the development of RAT. RAT should bring modern SAR algorithms to a wider user-base by simplifying in particular the data handling and processing of complex SAR data.
